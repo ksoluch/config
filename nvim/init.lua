@@ -3,6 +3,7 @@
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
+vim.g.EasyMotion_do_mapping = 0
 vim.keymap.set('n', 'S', '<Plug>(easymotion-s)', {
   silent = true, noremap = true, desc = "EasyMotion: Search All Character"
 })
@@ -254,4 +255,3 @@ vim.keymap.set('n', '+', vim.lsp.buf.definition, { desc = 'Go to Definition' })
 vim.keymap.set('i', '<C-c>', '<Nop>', { noremap = true, silent = true })
 vim.keymap.set('n', '<leader><leader>', '<C-^>', { silent = true, desc = 'Switch to previous buffer' })
 -- vim.keymap.set('n', '<leader><leader>', '<CMD>b#<CR>', { silent = true, desc = 'Switch to previous buffer' })
-
